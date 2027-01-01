@@ -38,7 +38,7 @@ I enjoy working across services, infrastructure, and delivery. These days, I'm f
 | [Animichi](https://github.com/lifeodyssey/animichi) | An anime pilgrimage app with conversational search, maps, and route planning in Japanese, English, and Chinese. |
 | [dsh-compressor](https://github.com/lifeodyssey/dsh-compressor) | A DeepSeek Harness plugin adapted from Headroom that compresses tool output, leaves cached prefixes unchanged, and lets agents retrieve the originals. |
 | [Share HTML](https://github.com/lifeodyssey/share-html) | Share a single HTML file through a sandboxed preview, with unlisted public links and access-key-protected private links. |
-| [Retypeset Odyssey](https://github.com/lifeodyssey/retypeset-odyssey) | An Astro theme extended from Retypeset, with multilingual publishing, npm distribution, and guidance for coding agents. Powers [my blog](https://zhenjia.dev/). |
+| [Shiori (栞)](https://github.com/lifeodyssey/astro-theme-shiori) | A typography-first Astro blog theme with multilingual publishing (en/ja/zh), npm distribution, and guidance for coding agents. Powers [my blog](https://zhenjia.dev/). |
 
 ## ✍️ Selected Writing
 
